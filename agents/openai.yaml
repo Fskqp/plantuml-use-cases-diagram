@@ -1,0 +1,7 @@
+interface:
+  display_name: "plantUML-Use-cases-diagram"
+  short_description: "Создание диаграмм кейсов и юз кейсов в PlantUML"
+  default_prompt: "Используй $plantuml-use-cases-diagram, чтобы создать или обновить UML Use Case Diagram проекта по предоставленным материалам."
+
+policy:
+  allow_implicit_invocation: true
